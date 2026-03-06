@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --cor_principal: #26333D;
+    --cor_branca: #FFFFFF;
+    --cor_destaque: #2FD6CB;
+    --cor_cinza: #F5F5F5;
+    --altura_cabecalho: 96px;
+}
+
+/* --------- CABECALHO --------- */
+header {
+    background-color: var(--cor_principal);
+    height: var(--altura_cabecalho);
+}
+
+.container_header {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto;
+    height: 100%;
+    align-items: center;
+}
+
+header nav {
+    width: 60%;
+    max-width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: var(--cor_branca);
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+
+/* --------- LOGIN --------- */
+.main_login {
+    width: 100vw;
+    height: calc(100vh - var(--altura_cabecalho));
+    background-image: url("../img/img\ banner.svg");
+    background-size: cover;
+    background-position: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box_login {
+    width: 90%;
+    max-width: 1160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(6.3px);
+    -webkit-backdrop-filter: blur(6.3px);
+    border: 1px solid rgba(255, 255, 255, 0.37);
+
+}
+
+.box_login span {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+form {
+    width: 90%;
+    max-width: 700px;
+    margin: 50px;
+}
+
+.form_linha {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* width: 90%;
+    max-width: 700px; */
+}
+
+.box_login label {
+    font-size: 18px;
+    font-weight: 700;
+
+}
+
+.box_login input {
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    padding-left: 5px;
+    font-size: 18px;
+
+
+}
+
+#email {
+    margin-bottom: 40px;
+}
+
+
+
+.recuperar_senha {
+   
+    text-align: end;
+    font-size: 15px;
+    margin-top: 5px;
+     color: var(--cor_principal);
+
+}
+
+
+button[type="submit"] {
+    background-color: var(--cor_principal);
+    width: 100%;
+    height: 50px;
+    font-size: 22px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    font-weight: 700;
+    border-radius: 10px;
+    border: none;
+    margin-top: 40px;
+
+}
+
+
+/* ---------- MEDIAS ---------- */
+
+@media screen and (max-width: 768px){
+    header nav{
+        position: absolute;
+        flex-direction: column;
+        align-items: end;
+        width: 100vw;
+        max-width: 100vw;
+        top: -275px;
+        z-index: 1;
+        left: 0;
+        border-radius: 0 0 30px 0;
+        background-color: var(--cor_principal);
+        padding: 50px;
+        transition: top 600ms ease-in-out;
+    }
+
+    header .icon_menu svg{
+        display: block;
+    }
+
+    header a{
+        margin: 15px 0;
+    }
+}

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Gamer</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+</head>
+
+<body>
+
+    <header>
+
+
+        <div class="container">
+            <img class="regular" src="../imgs/Logo Header.svg" alt="royal gamer">
+            <div class="menu_hamburger">
+                <svg onclick="AbrirFecharMenu()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                    <path
+                        d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" />
+                </svg>
+            </div>
+            <nav id="nav_header">
+
+                <a href="">CATALOGO</a>
+                <a href="">LOGIN</a>
+
+            </nav>
+
+
+
+        </div>
+    </header>
+    <main>
+        <section class="banner">
+            <div class="container_banner">
+                <div class="texto_banner">
+
+                    <span>Conheça Nossos Jogos!</span>
+                    <p> Navegue por títulos de todas as gerações, descubra <br> plataformas, gêneros e detalhes
+                        completos antes de <br> escolher sua próxima aventura. Seu próximo jogo <br> favorito começa
+                        aqui.</p>
+
+                </div>
+
+                <img src="../imgs/mulher login.png" alt="">
+
+
+            </div>
+        </section>
+
+        <section class="cards_info">
+            <h2>Catalogo de jogos</h2>
+
+            <div class="linha_h2"></div>
+
+            <div class="botom">
+                <input class="botao" placeholder="pesquisar..." type="pesquisar">
+                <button class="botao2"> Categorias</button>
+            </div>
+
+            <div class="container_cards_info">
+                <div class="card_info">
+                    <div class="esfera_icone">
+                        <img class="configurar" src="../imgs/Rectangle 16.png" alt="icone do jogo">
+                    </div>
+                    <h3>Minecrafit</h3>
+                    <p>R$ 70,00</p>
+                    <button class="detalhes">Detalhes</button>
+                </div>
+
+                <div class="card_info">
+                    <div class="esfera_icone">
+                        <img class="configurar" src="../imgs/Rectangle 16 (1).png" alt="icone de jogo">
+                    </div>
+                    <h3>call of duty</h3>
+                    <p>R$ 70,00</p>
+                    <button class="detalhes">Detalhes</button>
+                </div>
+
+                <div class="card_info">
+                    <div class="esfera_icone">
+                        <img class="configurar" src="../imgs/Rectangle 16 (2).png" alt="icone de jogo">
+                    </div>
+                    <h3>leag of legends</h3>
+                    <p>R$ 70,00</p>
+                    <button class="detalhes">Detalhes</button>
+                </div>
+            </div>
+
+            <div class="container_cards_info">
+                <div class="card_info">
+                    <div class="esfera_icone">
+                        <img class="configurar" src="../imgs/Rectangle 16 (3).png" alt="icone do jogo">
+                    </div>
+                    <h3>Valorant</h3>
+                    <p>R$ 70,00</p>
+                    <button class="detalhes">Detalhes</button>
+                </div>
+
+                <div class="card_info">
+                    <div class="esfera_icone">
+                        <img class="configurar" src="../imgs/Rectangle 16 (5).png" alt="icone de jogo">
+                    </div>
+                    <h3>Overcooked</h3>
+                    <p>R$ 70,00</p>
+                    <button class="detalhes">Detalhes</button>
+                </div>
+
+                <div class="card_info">
+                    <div class="esfera_icone">
+                        <img class="configurar" src="../imgs/Rectangle 16 (4).png" alt="icone de jogo">
+                    </div>
+                    <h3>Stardew Valley</h3>
+                    <p>R$ 70,00</p>
+                    <button class="detalhes">Detalhes</button>
+                </div>
+            </div>
+
+            <div class="paginacao">
+                <a href="">
+                    <svg class="icones" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                        <path
+                            d="M169.4 297.4C156.9 309.9 156.9 330.2 169.4 342.7L361.4 534.7C373.9 547.2 394.2 547.2 406.7 534.7C419.2 522.2 419.2 501.9 406.7 489.4L237.3 320L406.6 150.6C419.1 138.1 419.1 117.8 406.6 105.3C394.1 92.8 373.8 92.8 361.3 105.3L169.3 297.3z" />
+                    </svg>
+                </a>
+
+                <a class="icone" href="">1</a>
+                <a class="icone" href="">2</a>
+                <a class="icone" href="">3</a>
+                <a class="icone" href="">4</a>
+                <a class="icone" href="">5</a>
+
+                <a href="">
+                    <svg class="icones" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                        <path
+                            d="M471.1 297.4C483.6 309.9 483.6 330.2 471.1 342.7L279.1 534.7C266.6 547.2 246.3 547.2 233.8 534.7C221.3 522.2 221.3 501.9 233.8 489.4L403.2 320L233.9 150.6C221.4 138.1 221.4 117.8 233.9 105.3C246.4 92.8 266.7 92.8 279.2 105.3L471.2 297.3z" />
+                    </svg>
+                </a>
+
+            </div>
+
+
+        </section>
+
+
+        <section id="carouselExampleFade" class="carousel slide carousel-fade">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="../imgs/bannergreen.png" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="../imgs/bannerpurple.png" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="../imgs/bannerred.png" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="../imgs/bannesblue.png" class="d-block w-100" alt="...">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </section>
+
+
+
+        <section class="cards_informar">
+            <h2>Jogos online podem afetar o comportamento humano?</h2>
+
+            <div class="linha_subtitulo"></div>
+
+
+            <div class="container_cards_informar">
+
+
+                <img class="configurar" src="../imgs/dfl7wq1-cdca633d-85bc-4d7c-9a91-baa0847afd55 1.png"
+                    alt="icone do jogo">
+
+                <img class="configurar" src="../imgs/Group 10.png" alt="icone de jogo">
+
+                <img class="configurar" src="../imgs/Grand_Theft_Auto_Online_Logo.svg 1.png" alt="icone de jogo">
+
+
+            </div>
+
+            <div class="texto_h2">
+                <h2> Estudos indicam que jogos podem alterar o comportamento humano… <br>Principalmente quando o time
+                    resolve testar sua paciência em plena partida ranqueada <br>ou quando você acaba de spawnar e um
+                    player
+                    montado em um Opressor te mata.</h2>
+            </div>
+
+
+        </section>
+
+        <section class="rod">
+
+            <footer class="rodape">
+
+
+                <img src="../imgs/Vector.png" alt="royal gamer">
+
+                <nav class="email">
+
+                    <a href="">royalgames@email.com</a>
+                    <a href="">(11)99999-9999</a>
+                    <a href="">@RoyalGames</a>
+                </nav>
+
+            </footer>
+        </section>
+
+    </main>
+</body>
+
+</html>
