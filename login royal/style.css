@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    /* Todos os elementos */
+    padding: 0px;
+    /*margem interna de um elemento */
+    margin: 0px;
+    /*margem externa de um elemento */
+    box-sizing: border-box;
+    /*muda a estrutura de espacamentos */
+    font-family: "inter"
+
+
+
+}
+
+.titulo {
+
+    font-size: 50px;
+    font-weight: 300;
+    margin-bottom: 14px;
+    color: #ffff;
+
+}
+
+
+
+.mulher-image {
+    background-image: url("../imgs/mulher\ login.png");
+    background-size: cover;
+    background-position: 0px -100px;
+    background-color: #221c2d;
+    width: 50vw;
+    /*50% da largura do monitor*/
+    height: 100vh;
+
+
+}
+
+.page-container {
+
+    display: flex;
+    /* um ao lado do outro */
+
+}
+
+.login-container {
+    background-image: linear-gradient(#221c2d);
+    background-color: #221c2d;
+    width: 50vw;
+    /*50% da largura do monitor*/
+    height: 100vh;
+
+    display: flex;
+    /* ativar o flex */
+    flex-direction: column;
+    /* muda o flex para colunas */
+    align-items: center;
+    /* centralizar horizontalmente */
+    justify-content: center;
+    /* centralizar verticalmente */
+
+}
+
+
+.inpt {
+
+    padding: 18px;
+    /* margem interna */
+    background-color: #f7f9fb;
+    /* defina a cor de fundo */
+    width: 390px;
+    /* define a largura */
+    border: 1px solid #ccc;
+    /* definhe a borda */
+    border-radius: 10px;
+    /* define o arredondamento da borda */
+    margin-bottom: 45px;
+    /* define a distancia de um botao para o outro */
+
+
+}
+
+.button {
+
+    cursor: pointer;
+    background-color: #1c1c1c;
+    color: #f7f9fb;
+    border: none;
+    width: 150px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 15px;
+    border: solid 0.5px red;
+
+
+}

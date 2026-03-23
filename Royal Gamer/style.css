@@ -1,0 +1,421 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --cor_principal: #150b66;
+    --cor_branca: #FFFFFF;
+    --altura_cabecalho: 96px;
+}
+
+header {
+    background-color: black;
+    height: 79px;
+
+}
+
+.banner {
+
+    background-image: url("../imgs/Fundo\ Banner.png");
+    background-size: cover;
+    background-image: linear-gradient(#221c2d, #150b66, #221c2d);
+
+}
+
+.container_banner {
+    display: flex;
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto 0 auto;
+    justify-content: space-between;
+
+}
+
+.texto_banner {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    color: #ffffff;
+
+}
+
+.texto_banner span {
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.texto_banner p {
+    font-size: 25px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto 0 auto;
+    height: 75%;
+    align-items: center;
+    background-color: black;
+
+}
+
+.regular {
+
+    width: 145px;
+    height: 79px;
+
+}
+
+header nav {
+
+    width: 50%;
+    max-width: 300px;
+    display: flex;
+    justify-content: space-between;
+    color: #ffffff;
+    align-items: center;
+   
+
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+
+}
+.menu_hamburger{
+    width: 30px;
+    height: 30px;
+    fill: #ffffff;
+
+}
+header .menu_hamburger svg{
+    fill: var(--cor_branca);
+    width: 40px;
+    display: none;
+}
+
+/* ------- CARDS INFO -------- */
+
+.cards_info {
+    background-color: #221c2d;
+    padding-top: 130px;
+    padding-bottom: 130px;
+
+
+
+}
+
+.cards_info h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #ffffff;
+
+}
+
+.botao {
+
+    font-size: 15px;
+    background-color: #D6D2E633;
+    color: #ffffff;
+    border-radius: 10px;
+    border: solid 0.5px #a7a4a4;
+    height: 30px;
+    width: 400px;
+
+}
+
+.botao::placeholder {
+    color: #ffffff;
+}
+
+.botao2 {
+    text-align: center;
+    font-size: 15px;
+    background-color: #D6D2E633;
+    border-radius: 10px;
+    border: solid 0.5px #a7a4a4;
+    height: 30px;
+    color: #ffffff;
+    width: 150px;
+    margin: 0 auto;
+
+}
+
+.botom {
+    text-align: center;
+    font-size: 30px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 500px;
+    max-width: 1440px;
+
+
+
+
+}
+
+.linha_h2 {
+    height: 3px;
+    width: 300px;
+    background-color: red;
+    margin: 20px auto 100px;
+    border-radius: 2px;
+
+}
+
+.container_cards_info {
+
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 30px;
+
+}
+
+.card_info {
+    width: 376px;
+    height: 477px;
+    border-radius: 30px;
+    border: solid 1px var(--cor_principal);
+    box-shadow: 5px 5px 30px 0px rgba(0, 0, 0, 0.25);
+    -webkit-box-shadow: 5px 5px 30px 0px rgba(0, 0, 0, 0.25);
+    -moz-box-shadow: 5px 5px 30px 0px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    justify-content: space-evenly;
+    background-color: #221c2d;
+    padding: 60px;
+    padding-top: 30px;
+}
+
+.esfera_icone {
+
+    width: 130px;
+    height: 130px;
+    border-radius: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid 5px var(--cor_destaque);
+    position: absolute;
+    background-color: var(--cor_branca);
+
+
+}
+
+.card_info h3 {
+
+    text-transform: uppercase;
+    font-size: 20px;
+    width: 80px;
+    margin-top: 200px;
+    height: 70px;
+    padding: 50px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    color: #ffffff;
+
+}
+
+
+
+.configurar {
+
+    border-radius: 10px;
+    height: 295px;
+    font-size: 20px;
+    width: 272px;
+    margin-bottom: 130px;
+   
+
+}
+
+.card_info p {
+    width: 170px;
+    font-size: 20px;
+    text-align: center;
+    padding: -200px;
+    color: #ffffff;
+
+}
+
+.detalhes {
+    background-color: #ff004c;
+    color: #ffffff;
+    border-radius: 5px;
+    height: 30px;
+    width: 90px;
+    border: none;
+
+}
+
+.paginacao {
+    width: 500px;
+    height: 40px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding: 30px;
+
+}
+
+.icones {
+    width: 40px;
+    height: 40px;
+    background-color: #221c2d;
+    display: flex;
+    justify-content: space-between;
+    fill: #ffffff
+}
+
+.icone {
+
+    width: 40px;
+    height: 40px;
+    background-color: #221c2d;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    max-width: 300px;
+    align-items: center;
+    border-radius: 3px;
+    border: solid 1px, #ff004c;
+
+}
+
+.iconex {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 300px;
+    align-items: center;
+    letter-spacing: 30px;
+    margin: 0 auto, 0 auto;
+
+}
+
+.linha_subtitulo {
+    height: 3px;
+    width: 900px;
+    background-color: red;
+    margin: 20px auto 100px;
+    border-radius: 2px;
+
+}
+
+.cards_informar {
+
+    background-color: #221c2d;
+    padding-top: 130px;
+    padding-bottom: 130px;
+}
+
+.cards_informar h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #ffffff;
+
+}
+
+.container_cards_informar{
+
+    display: flex;
+    justify-content: space-evenly;
+    width: 60%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.texto_h2{
+
+    font-weight: 40px;
+    font-size: 20px;
+   
+}
+.rod {
+    background-color: #221c2d;
+    width: 100%;
+}
+
+.rodape {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between; /* separa esquerda e direita */
+    align-items: center; /* centraliza verticalmente */
+}
+
+.rodape img {
+    width: 120px; /* ajuste como quiser */
+}
+
+.info {
+    display: flex;
+    gap: 50px; /* espaço entre os links */
+}
+
+.info a {
+    color: white;
+    text-decoration: none;
+}
+
+.info a:hover {
+    text-decoration: underline;
+}
+
+
+.email a {
+    color: white;   
+    text-decoration: none; 
+}
+
+/* ---------- MEDIAS ---------- */
+
+@media screen and (max-width: 768px){
+    header nav{
+        position: absolute;
+        flex-direction: column;
+        align-items: end;
+        width: 100vw;
+        max-width: 100vw;
+        background-color: var(--cor_principal);
+        top: -275px;
+        left: 0;
+        z-index: 1;
+        border-radius: 0 0 0 30px;
+        padding: 50px;
+        transition: top 600ms ease-in-out;
+    }
+
+    header a {
+        margin: 15px 0;
+    }
+
+    header .menu_hamburger svg{
+        display: block;
+    }
+
+}
+   
