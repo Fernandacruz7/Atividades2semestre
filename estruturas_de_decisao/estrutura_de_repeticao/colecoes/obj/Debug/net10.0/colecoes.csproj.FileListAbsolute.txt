@@ -1,0 +1,14 @@
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\bin\Debug\net10.0\colecoes.exe
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\bin\Debug\net10.0\colecoes.deps.json
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\bin\Debug\net10.0\colecoes.runtimeconfig.json
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\bin\Debug\net10.0\colecoes.dll
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\bin\Debug\net10.0\colecoes.pdb
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\obj\Debug\net10.0\colecoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\obj\Debug\net10.0\colecoes.AssemblyInfoInputs.cache
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\obj\Debug\net10.0\colecoes.AssemblyInfo.cs
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\obj\Debug\net10.0\colecoes.csproj.CoreCompileInputs.cache
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\obj\Debug\net10.0\colecoes.dll
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\obj\Debug\net10.0\refint\colecoes.dll
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\obj\Debug\net10.0\colecoes.pdb
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\obj\Debug\net10.0\colecoes.genruntimeconfig.cache
+C:\Users\46966977896\Desktop\dev-google\estruturas_de_decisao\estrutura_de_repeticao\colecoes\obj\Debug\net10.0\ref\colecoes.dll

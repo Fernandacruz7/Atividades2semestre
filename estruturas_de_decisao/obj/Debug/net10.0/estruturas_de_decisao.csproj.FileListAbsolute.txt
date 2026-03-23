@@ -1,0 +1,14 @@
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\bin\Debug\net10.0\estruturas_de_decisao.exe
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\bin\Debug\net10.0\estruturas_de_decisao.deps.json
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\bin\Debug\net10.0\estruturas_de_decisao.runtimeconfig.json
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\bin\Debug\net10.0\estruturas_de_decisao.dll
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\bin\Debug\net10.0\estruturas_de_decisao.pdb
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\obj\Debug\net10.0\estruturas_de_decisao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\obj\Debug\net10.0\estruturas_de_decisao.AssemblyInfoInputs.cache
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\obj\Debug\net10.0\estruturas_de_decisao.AssemblyInfo.cs
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\obj\Debug\net10.0\estruturas_de_decisao.csproj.CoreCompileInputs.cache
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\obj\Debug\net10.0\estruturas_de_decisao.dll
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\obj\Debug\net10.0\refint\estruturas_de_decisao.dll
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\obj\Debug\net10.0\estruturas_de_decisao.pdb
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\obj\Debug\net10.0\estruturas_de_decisao.genruntimeconfig.cache
+C:\Users\46966977896\Desktop\Dev-Google\estruturas_de_decisao\obj\Debug\net10.0\ref\estruturas_de_decisao.dll

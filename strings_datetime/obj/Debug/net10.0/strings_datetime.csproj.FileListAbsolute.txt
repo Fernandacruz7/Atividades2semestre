@@ -1,0 +1,14 @@
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\bin\Debug\net10.0\strings_datetime.exe
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\bin\Debug\net10.0\strings_datetime.deps.json
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\bin\Debug\net10.0\strings_datetime.runtimeconfig.json
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\bin\Debug\net10.0\strings_datetime.dll
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\bin\Debug\net10.0\strings_datetime.pdb
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\obj\Debug\net10.0\strings_datetime.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\obj\Debug\net10.0\strings_datetime.AssemblyInfoInputs.cache
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\obj\Debug\net10.0\strings_datetime.AssemblyInfo.cs
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\obj\Debug\net10.0\strings_datetime.csproj.CoreCompileInputs.cache
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\obj\Debug\net10.0\strings_datetime.dll
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\obj\Debug\net10.0\refint\strings_datetime.dll
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\obj\Debug\net10.0\strings_datetime.pdb
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\obj\Debug\net10.0\strings_datetime.genruntimeconfig.cache
+C:\Users\46966977896\Desktop\dev-google\strings_datetime\obj\Debug\net10.0\ref\strings_datetime.dll

@@ -1,0 +1,41 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "estruturas_de_decisao", "estruturas_de_decisao\estruturas_de_decisao.csproj", "{254E845B-E28C-48BD-83C0-4C664C5BFDB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "variaveis", "variaveis\variaveis.csproj", "{E7E58873-0451-5F84-2399-28364CE7BA01}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "estruturas_de_decisao (1)", "estruturas_de_decisao (1)", "{0D05598D-2BC8-F6AF-7FAA-1B18D7F4B79D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "estrutura_de_repeticao", "estruturas_de_decisao\estrutura_de_repeticao\estrutura_de_repeticao.csproj", "{02BD23B9-1FD8-92C5-64EF-E177561996FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{254E845B-E28C-48BD-83C0-4C664C5BFDB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{254E845B-E28C-48BD-83C0-4C664C5BFDB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{254E845B-E28C-48BD-83C0-4C664C5BFDB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{254E845B-E28C-48BD-83C0-4C664C5BFDB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E7E58873-0451-5F84-2399-28364CE7BA01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7E58873-0451-5F84-2399-28364CE7BA01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7E58873-0451-5F84-2399-28364CE7BA01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7E58873-0451-5F84-2399-28364CE7BA01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02BD23B9-1FD8-92C5-64EF-E177561996FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02BD23B9-1FD8-92C5-64EF-E177561996FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02BD23B9-1FD8-92C5-64EF-E177561996FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02BD23B9-1FD8-92C5-64EF-E177561996FB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{02BD23B9-1FD8-92C5-64EF-E177561996FB} = {0D05598D-2BC8-F6AF-7FAA-1B18D7F4B79D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {44C05998-9F79-4E4A-BBCD-B5CBC3872FAC}
+	EndGlobalSection
+EndGlobal
